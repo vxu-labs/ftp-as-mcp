@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ftp-as-mcp",
+  "version": "0.1.0",
+  "description": "Scoped SFTP file transfers with optional SSH diagnostics.",
+  "author": { "name": "VXU Labs" },
+  "repository": "https://github.com/vxu-labs/ftp-as-mcp",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}

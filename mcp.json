@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ftp-as-mcp": {
+      "command": "${PLUGIN_ROOT}/.venv/bin/python",
+      "args": ["-m", "ftp_as_mcp"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

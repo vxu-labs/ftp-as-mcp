@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftp-as-mcp"
+version = "0.1.0"
+description = "Scoped SFTP and optional SSH diagnostics for MCP clients"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.28,<2", "paramiko>=3.5,<6"]
+
+[project.scripts]
+ftp-as-mcp = "ftp_as_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
